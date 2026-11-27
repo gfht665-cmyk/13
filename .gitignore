@@ -1,0 +1,38 @@
+# Local browser profiles and scratch/temp artifacts
+scratch/
+scratch_chrome_profile/
+scratch_chrome_profile2/
+scratch_chrome_test/
+
+# Internal dev/research pipelines, backups, and unused datasets
+agents/
+pipeline/
+generated/
+thumbnails/
+server.js
+data/pipeline/
+data/1as_ai_dataset/
+data/1as_ai_dataset_backup_phase_initial/
+data/stages/
+data/one_as.js
+*.backup*.js
+*.json
+*.txt
+
+# Internal audit & phase reports
+*_REPORT.md
+*AUDIT*.md
+*_VALIDATION.md
+*_COMPLETENESS.md
+COMPETITOR_GAP_ANALYSIS_4AM.md
+
+# Local test harnesses
+test_extensibility.html
+test_runner.html
+ui_verifier.html
+subject_audit.html
+
+# OS & tooling files
+node_modules/
+.DS_Store
+Thumbs.db

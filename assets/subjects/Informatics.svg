@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <radialGradient id="screenBg" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="60%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="monitorBody" cx="35%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </radialGradient>
+    <radialGradient id="standGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </radialGradient>
+    <radialGradient id="iconGlow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </radialGradient>
+    <filter id="clayShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0369a1" flood-opacity="0.25"/>
+    </filter>
+    <filter id="innerGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#ffffff" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Glow Behind Monitor -->
+  <circle cx="256" cy="240" r="210" fill="#e0f2fe" opacity="0.6"/>
+
+  <!-- Base Stand -->
+  <ellipse cx="256" cy="425" rx="100" ry="24" fill="url(#standGrad)" filter="url(#clayShadow)"/>
+  <ellipse cx="256" cy="422" rx="90" ry="18" fill="#f1f5f9"/>
+  <!-- Neck Stand -->
+  <path d="M236 340 L276 340 L284 415 L228 415 Z" fill="url(#standGrad)"/>
+
+  <!-- Monitor Body -->
+  <rect x="76" y="80" width="360" height="260" rx="36" fill="url(#monitorBody)" filter="url(#clayShadow)"/>
+  <rect x="80" y="84" width="352" height="252" rx="32" fill="#ffffff" opacity="0.4"/>
+
+  <!-- Screen Display -->
+  <rect x="100" y="104" width="312" height="212" rx="22" fill="url(#screenBg)"/>
+  
+  <!-- Screen Gloss Reflection -->
+  <path d="M100 104 Q 256 120 412 180 L412 104 Z" fill="#ffffff" opacity="0.15"/>
+
+  <!-- Code Brackets & Slash in Center -->
+  <g filter="url(#innerGlow)">
+    <!-- Left Bracket < -->
+    <path d="M185 175 L145 210 L185 245" fill="none" stroke="url(#iconGlow)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Slash / -->
+    <line x1="240" y1="255" x2="272" y2="165" stroke="#facc15" stroke-width="16" stroke-linecap="round"/>
+    
+    <!-- Right Bracket > -->
+    <path d="M327 175 L367 210 L327 245" fill="none" stroke="url(#iconGlow)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Status dots on display (window controls) -->
+  <circle cx="125" cy="122" r="6" fill="#f87171"/>
+  <circle cx="143" cy="122" r="6" fill="#facc15"/>
+  <circle cx="161" cy="122" r="6" fill="#4ade80"/>
+
+  <!-- Camera / Sensor on top bezel -->
+  <circle cx="256" cy="94" r="4" fill="#64748b"/>
+</svg>
